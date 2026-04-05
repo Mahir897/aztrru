@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, --- AZERBAIJAN ---
+https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/az.m3u8
+
+#EXTINF:-1, --- TURKEY ---
+https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/tr.m3u8
+
+#EXTINF:-1, --- RUSSIA ---
+https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/ru.m3u8
