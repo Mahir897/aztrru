@@ -1,9 +1,10 @@
 #EXTM3U
-#EXTINF:-1, --- AZERBAIJAN ---
+
+#EXTINF:-1 group-title="AZERBAIJAN", AzTV
 https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/az.m3u8
 
-#EXTINF:-1, --- TURKEY ---
+#EXTINF:-1 group-title="TURKEY", TRT 1
 https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/tr.m3u8
 
-#EXTINF:-1, --- RUSSIA ---
+#EXTINF:-1 group-title="RUSSIA", Perviy Kanal
 https://raw.githubusercontent.com/free-tv/iptv/master/playlists/countries/ru.m3u8
